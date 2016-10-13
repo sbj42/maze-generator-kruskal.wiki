@@ -1,0 +1,1 @@
+* Try path compression 
